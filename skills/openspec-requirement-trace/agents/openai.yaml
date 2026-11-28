@@ -1,0 +1,6 @@
+interface:
+  display_name: "Трейс требований OpenSpec"
+  short_description: "Цепочки от требований до кода и результатов проверок"
+  default_prompt: "Используй $openspec-requirement-trace и собери по одной цепочке на каждое требование, от названия через код до результата со ссылкой на evidence.md."
+policy:
+  allow_implicit_invocation: true
